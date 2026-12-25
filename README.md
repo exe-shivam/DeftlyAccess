@@ -1,3 +1,23 @@
+# DeftlyAccess — by Deftly Solutions
+
+> **Agency-focused website accessibility auditing & remediation workspace**, built around the open-source [Pa11y](https://github.com/pa11y/pa11y) v10.0.0 engine (`5c3b4182f752cd145849f5b0fafd5cbbaa4f3da6`, **LGPL-3.0-only**, © Team Pa11y).
+>
+> DeftlyAccess is maintained by **Shivam Jaiswal / Deftly Solutions** and is **not** affiliated with or endorsed by Team Pa11y. Automated accessibility checks never establish complete WCAG compliance.
+>
+> See [PROVENANCE.md](PROVENANCE.md), [ATTRIBUTION.md](ATTRIBUTION.md), [LICENSE_AUDIT.md](LICENSE_AUDIT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [SECURITY.md](SECURITY.md), [ARCHITECTURE.md](ARCHITECTURE.md), [DEPLOYMENT.md](DEPLOYMENT.md), and [CONTRIBUTION_LEDGER.md](CONTRIBUTION_LEDGER.md).
+
+### DeftlyAccess Modules
+- **`packages/shared/`** — types, SSRF/IPv4/IPv6 URL guard, DNS rebinding guard, tenant isolation & RBAC, secret-redacting logger, project & audit stores, scrypt/HMAC session auth.
+- **`packages/audit-engine/`** — Pa11y adapter (`axe`, `htmlcs`, WCAG 2.0/2.1), domain-scoped multi-page crawler with redirect revalidation, rate limiter, config validator.
+- **`packages/result-normalizer/`** — finding normalizer, rule/page grouper, compatible diff/regression engine, severity breakdown.
+- **`packages/remediation/`** — remediation task store & evidence-bounded guidance generator.
+- **`packages/reporting/`** — XSS-safe agency-branded HTML report, PDF print layout metadata, formula-safe CSV export.
+- **`apps/worker/`**, **`apps/api/`**, **`apps/web/`** — bounded async job queue, HTTP API server with security headers, accessible semantic HTML dashboard shell.
+
+---
+
+## Upstream Pa11y README
+
 # Pa11y
 
 Pa11y is your automated accessibility testing pal. It runs accessibility tests on your pages via the command line or Node.js, so you can automate your testing process.
